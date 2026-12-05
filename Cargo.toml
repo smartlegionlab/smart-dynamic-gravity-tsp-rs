@@ -1,6 +1,6 @@
 [package]
 name = "smart-dynamic-gravity-tsp"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 authors = ["Alexander Suvorov (smartlegionlab) <smartlegionlab@gmail.com>"]
 description = "A high-performance Rust library for solving the Traveling Salesman Problem (TSP) using the novel Dynamic Gravity algorithm."

@@ -1,4 +1,4 @@
-# smart-dynamic-gravity-tsp-rs <sup>v0.1.0</sup>
+# smart-dynamic-gravity-tsp-rs
 
 [![Crates.io](https://img.shields.io/crates/v/smart-dynamic-gravity-tsp)](https://crates.io/crates/smart-dynamic-gravity-tsp)
 [![Documentation](https://docs.rs/smart-dynamic-gravity-tsp/badge.svg)](https://docs.rs/smart-dynamic-gravity-tsp)
@@ -174,21 +174,22 @@ Run benchmarks:
 cargo bench
 ```
 
+---
+
 ## Ecosystem
 
-This library is part of the [**NP Problem Ecosystem**](https://smartlegionlab.com/ecosystems.html) - a comprehensive suite of exact and heuristic solvers for the Traveling Salesman Problem:
+**smart-dynamic-gravity-tsp-rs** is part of the [NP Problem Ecosystem](https://smartlegionlab.github.io/ecosystems/np-problem-ecosystem.html) - a family of exact and heuristic solvers for NP-complete problems such as the Traveling Salesman Problem, from provably optimal solutions to large-scale heuristics, with a professional benchmark framework, grounded in the Position-Candidate-Hypothesis (PCH) paradigm.
 
-| Project                                                                          | Description                                            | Language |
-|----------------------------------------------------------------------------------|--------------------------------------------------------|----------|
-| **[Exact TSP Solver](https://github.com/smartlegionlab/exact-tsp-solver)**       | High-performance exact solver using Branch and Bound   | Go       |
-| **[Smart TSP Oracle](https://github.com/smartlegionlab/smart-tsp-oracle)**       | Exact solver with adaptive thresholding                | Python   |
-| **[Smart TSP Solver](https://github.com/smartlegionlab/smart-tsp-solver)**       | Heuristic solver with Angular-Radial & Dynamic Gravity | Python   |
-| **[Smart TSP Benchmark](https://github.com/smartlegionlab/smart-tsp-benchmark)** | Professional testing infrastructure                    | Python   |
-| **[smart-pch-tsp](https://github.com/smartlegionlab/smart-pch-tsp-rs)**          | Universal PCH path improver                            | Rust     |
-| **smart-dynamic-gravity-tsp**                                                    | High-performance Rust library for TSP                  | Rust     |
-
-
-All projects are grounded in the [**Position-Candidate-Hypothesis (PCH)**](https://smartlegionlab.com/research.html) paradigm for NP-complete problems.
+| Project                                | Description                                                                                                                                                                                                                                                                   | Site                                                                                          | Repository                                                                         |
+|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| Exact TSP Solver (Rust)                | Dual-mode TSP solver in Rust: exact Branch & Bound with proven optimality, plus heuristic threshold search with reference gap.                                                                                                                                                | [Page](https://smartlegionlab.github.io/projects/exact-tsp-solver-rs.html)                    | [GitHub](https://github.com/smartlegionlab/exact-tsp-solver-rs)                    |
+| Exact TSP Solver                       | A dual-mode solver for the Traveling Salesman Problem written in Go, featuring exact Branch & Bound with proven optimality and heuristic threshold search with reference gap.                                                                                                 | [Page](https://smartlegionlab.github.io/projects/exact-tsp-solver.html)                       | [GitHub](https://github.com/smartlegionlab/exact-tsp-solver)                       |
+| Smart TSP Oracle                       | A high-performance, exact solver for the Traveling Salesman Problem (TSP) implemented in Python. Utilizes an intelligent Branch and Bound algorithm with adaptive thresholding to find the globally optimal solution for small to medium-sized TSP instances.                 | [Page](https://smartlegionlab.github.io/projects/smart-tsp-oracle.html)                       | [GitHub](https://github.com/smartlegionlab/smart-tsp-oracle)                       |
+| Smart TSP Benchmark                    | Professional algorithm testing infrastructure with customizable scenarios and detailed metrics.                                                                                                                                                                               | [Page](https://smartlegionlab.github.io/projects/smart-tsp-benchmark.html)                    | [GitHub](https://github.com/smartlegionlab/smart-tsp-benchmark)                    |
+| Smart TSP Solver                       | A high-performance Python library for solving the Traveling Salesman Problem (TSP) using novel heuristic approaches. Features advanced algorithms that outperform classical methods by 25% on real-world clustered data while maintaining practical computational efficiency. | [Page](https://smartlegionlab.github.io/projects/smart-tsp-solver.html)                       | [GitHub](https://github.com/smartlegionlab/smart-tsp-solver)                       |
+| smart-pch-tsp-rs                       | Universal TSP path improver using the PCH (Position-Candidate-Hypothesis) paradigm. PCH takes ANY TSP path (from ANY algorithm), statistically analyzes it, and synthesizes a shorter path.                                                                                   | [Page](https://smartlegionlab.github.io/projects/smart-pch-tsp-rs.html)                       | [GitHub](https://github.com/smartlegionlab/smart-pch-tsp-rs)                       |
+| smart-dynamic-gravity-tsp-rs           | A high-performance Rust library for solving the Traveling Salesman Problem (TSP) using the novel Dynamic Gravity algorithm.                                                                                                                                                   | [Page](https://smartlegionlab.github.io/projects/smart-dynamic-gravity-tsp-rs.html)           | [GitHub](https://github.com/smartlegionlab/smart-dynamic-gravity-tsp-rs)           |
+| Position-Candidate-Hypothesis Paradigm | A theoretical paradigm for structural-statistical analysis of NP-complete problems. Shifting focus from combinatorial search to structural decomposition.                                                                                                                     | [Page](https://smartlegionlab.github.io/research/position-candidate-hypothesis-paradigm.html) | [GitHub](https://github.com/smartlegionlab/position-candidate-hypothesis-paradigm) |
 
 ---
 
@@ -228,9 +229,19 @@ cargo login
 cargo publish
 
 # Create and push git tag
-git tag v0.1.0
-git push origin v0.1.0
+git tag v0.1.1
+git push origin v0.1.1
 ```
+
+---
+
+## Author
+
+**Alexander Suvorov**
+
+- GitHub: [smartlegionlab](https://github.com/smartlegionlab)
+- Website: [smartlegionlab.github.io](https://smartlegionlab.github.io)
+
 
 ---
 
@@ -240,19 +251,14 @@ git push origin v0.1.0
 
 Copyright © 2026, [Alexander Suvorov](https://github.com/smartlegionlab)
 
-## Author
-
-**Alexander Suvorov**
-
-- GitHub: [smartlegionlab](https://github.com/smartlegionlab)
-- Website: [smartlegionlab.com](https://smartlegionlab.com)
-
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 **By using this software, you agree to the full disclaimer terms.**
 
 **Summary:** Software provided "AS IS" without warranty. You assume all risks.
 
 **Full legal disclaimer:** See [DISCLAIMER.md](https://github.com/smartlegionlab/smart-dynamic-gravity-tsp-rs/blob/master/DISCLAIMER.md)
+
+
